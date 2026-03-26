@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <RootNamespace>Griddy.Spreadsheet.UI.Sample</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Griddy.Spreadsheet.Interface\Griddy.Spreadsheet.Interface.csproj" />
+      <ProjectReference Include="..\Griddy.Chart\Griddy.Chart.csproj" />
+      <ProjectReference Include="..\Griddy.Spreadsheet.UI.Interface\Griddy.Spreadsheet.UI.Interface.csproj" />
+      <ProjectReference Include="..\Griddy.Spreadsheet.UI\Griddy.Spreadsheet.UI.csproj" />
+      <ProjectReference Include="..\Griddy.Spreadsheet\Griddy.Spreadsheet.csproj" />
+    </ItemGroup>
+
+</Project>

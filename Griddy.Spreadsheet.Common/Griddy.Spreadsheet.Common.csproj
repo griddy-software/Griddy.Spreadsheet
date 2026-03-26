@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AssemblyName>Griddy.Spreadsheet.Common</AssemblyName>
+        <RootNamespace>Griddy.Spreadsheet.Common</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Compile Remove="Griddy\Spreadsheet\TreeMap.cs" />
+    </ItemGroup>
+
+</Project>

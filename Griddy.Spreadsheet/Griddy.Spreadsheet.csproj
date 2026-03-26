@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <AssemblyName>Griddy.Spreadsheet</AssemblyName>
+        <RootNamespace>Griddy.Spreadsheet</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Griddy.Spreadsheet.Base\Griddy.Spreadsheet.Base.csproj" />
+      <ProjectReference Include="..\Griddy.CalcEngine\Griddy.CalcEngine.csproj" />
+      <ProjectReference Include="..\Griddy.Chart\Griddy.Chart.csproj" />
+      <ProjectReference Include="..\Griddy.Spreadsheet.Common\Griddy.Spreadsheet.Common.csproj" />
+      <ProjectReference Include="..\Griddy.Drawing\Griddy.Drawing.csproj" />
+      <ProjectReference Include="..\Griddy.Spreadsheet.Interface\Griddy.Spreadsheet.Interface.csproj" />
+      <ProjectReference Include="..\Griddy.SimpleRichTextBox\Griddy.SimpleRichTextBox.csproj" />
+      <ProjectReference Include="..\Griddy.Spreadsheet.UI.Interface\Griddy.Spreadsheet.UI.Interface.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="System.Text.Encoding.CodePages" Version="8.0.0" />
+    </ItemGroup>
+
+</Project>
